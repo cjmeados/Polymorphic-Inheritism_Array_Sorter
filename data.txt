@@ -1,0 +1,27 @@
+3rd_Lair  30  13
+3rd_Lair  30  13
+Ollie_&_Co.  20  9
+Showcase  10  10
+Del_Mar  40 
+Hopkins_Overpass  20
+Hopkins_Overpass  20
+Rocket_Park  10  true
+Rocket_Park  10  true
+Venice_Public  40  true
+La_Familia  15  15
+Sunshine_Park  10  true
+Veterans_Memorial_Park 4 true
+Pastranaland  50
+Kurty_P's_Backyard  5
+Blaine_YMCA  7  false
+Eveleth_Park  4  true
+Bethel_Playground 5  true
+Woodward  150  30
+Plymouth_Pump_Track 1  false
+International_Falls_Park 12
+Gravity_Park 25  false
+New_Hope_Park  12  true
+Woodward 50  20
+La_Familia 20  12
+Jack's_Backwoods_Ramp 1
+That_Curb_Off_65th  1
